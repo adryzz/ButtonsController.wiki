@@ -10,4 +10,4 @@ Clock on "Save" and it should close and create `config.xml`.
 
 It exited because a file is missing: `CustomActions.dll`, and we'll create it now.
 
-Go to [Create Actions]()
+Go to [Create Actions](https://github.com/adryzz/ButtonsController/wiki/Creating-Actions)
